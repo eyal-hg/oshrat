@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="he">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>תודה · אושרת אזרזר</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Rubik', sans-serif;
+      direction: rtl;
+      background: #F7F8FD;
+      color: #1A1A2E;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      overflow: hidden;
+      position: relative;
+    }
+    body::before {
+      content: '';
+      position: absolute;
+      top: -200px; right: -200px;
+      width: 700px; height: 700px;
+      background: radial-gradient(circle, rgba(117,87,227,0.1) 0%, transparent 60%);
+      pointer-events: none;
+    }
+    body::after {
+      content: '';
+      position: absolute;
+      bottom: -200px; left: -200px;
+      width: 700px; height: 700px;
+      background: radial-gradient(circle, rgba(117,87,227,0.07) 0%, transparent 60%);
+      pointer-events: none;
+    }
+    .wrap { max-width: 520px; text-align: center; position: relative; }
+    .check {
+      width: 96px; height: 96px;
+      margin: 0 auto 32px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #7557E3 0%, #989EF5 100%);
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 12px 36px rgba(117,87,227,0.35);
+    }
+    .check svg { width: 44px; height: 44px; stroke: #fff; stroke-width: 3; fill: none; }
+    h1 {
+      font-size: clamp(28px, 5vw, 42px);
+      font-weight: 900;
+      letter-spacing: -1px;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+    p {
+      color: #696971;
+      font-size: 17px;
+      line-height: 1.75;
+      margin-bottom: 36px;
+      max-width: 420px;
+      margin-left: auto; margin-right: auto;
+    }
+    .btn {
+      display: inline-block;
+      padding: 16px 36px;
+      border-radius: 40px;
+      background: #7557E3;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 16px;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 20px rgba(117,87,227,0.3);
+    }
+    .btn:hover { background: #9478F0; transform: translateY(-2px); box-shadow: 0 8px 28px rgba(117,87,227,0.4); }
+    .brand { margin-top: 56px; color: #696971; font-size: 13px; letter-spacing: 0.5px; }
+    .brand strong { color: #1A1A2E; font-weight: 800; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="check">
+      <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+    </div>
+    <h1>קיבלתי את הפרטים שלך 🤍</h1>
+    <p>תודה שפנית. אני אחזור אליך תוך 24 שעות לתאם את פגישת ההכרות. אם דחוף — אפשר גם ישירות בוואטסאפ.</p>
+    <a href="https://wa.me/972543218102" class="btn">לוואטסאפ עכשיו →</a>
+    <div class="brand">
+      <strong>אושרת אזרזר</strong> · NLP · ליווי אישי לשינוי
+    </div>
+  </div>
+</body>
+</html>

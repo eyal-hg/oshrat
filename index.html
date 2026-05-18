@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>אושרת אזרזר · NLP · ליווי אישי לשינוי</title>
-  <meta name="description" content="אושרת אזרזר — מאסטר NLP, מטפלת ומאמנת. 17 שנות ניסיון בליווי אישי להעצמה, התמודדות עם חרדות, שיפור תקשורת והתפתחות אישית. מסלול נוסף ייעודי לבעלי עסקים — ג'אמפה ביזנס.">
+  <meta name="description" content="אושרת אזרזר — מאסטר NLP, מטפלת ומאמנת. 7 שנות ניסיון בליווי אישי להעצמה, התמודדות עם חרדות, שיפור תקשורת והתפתחות אישית. מסלול נוסף ייעודי לבעלי עסקים — ג'אמפה ביזנס.">
   <link rel="canonical" href="https://osher-at.com/">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="אושרת אזרזר · NLP · ליווי אישי לשינוי">
-  <meta property="og:description" content="17 שנות ניסיון בליווי אנשים בנקודות הסף שלהם. שני מסלולים: ליווי אישי + ג'אמפה ביזנס לבעלי עסקים.">
+  <meta property="og:description" content="7 שנות ניסיון בליווי אנשים בנקודות הסף שלהם. שני מסלולים: ליווי אישי + ג'אמפה ביזנס לבעלי עסקים.">
   <meta property="og:image" content="https://osher-at.com/assets/og-home.jpg">
   <meta property="og:url" content="https://osher-at.com/">
   <meta property="og:locale" content="he_IL">
@@ -84,7 +84,7 @@
           <span class="hero-tag">NLP · קואצ'ינג · ליווי מנטלי</span>
           <h1>אושר הוא <span class="accent-purple">החלטה</span>.<br>וכל החלטה אפשר ללמוד לקבל.</h1>
           <p class="subtitle">
-            17 שנה אני מלווה אנשים בנקודות הסף שלהם — שם שבו ההרגלים הישנים כבר לא עובדים,
+            7 שנים אני מלווה אנשים בנקודות הסף שלהם — שם שבו ההרגלים הישנים כבר לא עובדים,
             וחייב לקרות משהו אחר. בעבודה משותפת אנחנו לא מחפשים תירוצים — אנחנו מחפשים מה באמת עוצר.
           </p>
           <div class="hero-cta">
@@ -99,12 +99,12 @@
           </div>
           <div class="hero-stats">
             <div class="stat">
-              <span class="stat-num">17+</span>
+              <span class="stat-num">7</span>
               <span class="stat-label">שנות ניסיון</span>
             </div>
             <div class="stat">
-              <span class="stat-num">800+</span>
-              <span class="stat-label">מלווים</span>
+              <span class="stat-num">200+</span>
+              <span class="stat-label">מטופלים</span>
             </div>
             <div class="stat">
               <span class="stat-num">NLP</span>
@@ -353,14 +353,23 @@
         <h2>הצעד הראשון הוא <span class="accent-purple">השיחה הראשונה</span></h2>
         <p class="cta-sub">השאר/י פרטים — אני אחזור אליך תוך 24 שעות לתאם פגישת הכרות. בלי לחץ, בלי מחויבות.</p>
 
-        <form class="contact-form" id="contact-form" onsubmit="return false;">
+        <form class="contact-form" id="contact-form"
+              name="contact"
+              method="POST"
+              data-netlify="true"
+              netlify-honeypot="bot-field"
+              action="/thank-you.html">
+          <input type="hidden" name="form-name" value="contact">
+          <p hidden>
+            <label>אל תמלא שדה זה: <input name="bot-field"></label>
+          </p>
           <input type="text" name="name" placeholder="שם מלא" autocomplete="name" required>
           <input type="tel" name="phone" placeholder="מספר טלפון" autocomplete="tel" dir="ltr" required>
           <select name="path" required>
             <option value="">המסלול שמעניין אותך</option>
-            <option value="personal">ליווי אישי</option>
-            <option value="jampa">ג'אמפה ביזנס</option>
-            <option value="not-sure">עדיין לא בטוח</option>
+            <option value="ליווי אישי">ליווי אישי</option>
+            <option value="ג'אמפה ביזנס">ג'אמפה ביזנס</option>
+            <option value="עדיין לא בטוח">עדיין לא בטוח</option>
           </select>
           <button type="submit">שלחי בקשה</button>
         </form>
